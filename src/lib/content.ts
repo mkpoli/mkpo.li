@@ -377,6 +377,7 @@ const PUBLIC_REPO_WORKS: MiniWork[] = [
 	{ name: 'glyph-atlas', href: 'https://glyphatlas.org', category: 'language' },
 	{ name: 'unencoded-db', href: 'https://rare.glyphatlas.org', category: 'language' },
 	{ name: 'han-input', href: 'https://han.mkpo.li', category: 'language' },
+	{ name: 'Glyph Atlas', href: 'https://glyphatlas.org', category: 'language' },
 	{ name: 'tangut-input', href: 'https://tangut.mkpo.li', category: 'language' },
 	{ name: 'khitan-input', href: 'https://khitan.mkpo.li', category: 'language' },
 	{ name: 'jurchen-input', href: 'https://jurchen.mkpo.li', category: 'language' },
